@@ -2,6 +2,8 @@
 
 **About**
 
+Frontend built and configured using Base44; Backend logic and API orchestration built by me using n8n
+
 View and Edit  your app on [Base44.com](http://Base44.com) 
 
 This project contains everything you need to run your app locally.
